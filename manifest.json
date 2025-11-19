@@ -1,0 +1,17 @@
+{
+  "name": "Менеджер паролей",
+  "short_name": "PasswordManager",
+  "description": "Приложение для управления паролями с локальным хранением",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#4a6fa5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "iconka.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
